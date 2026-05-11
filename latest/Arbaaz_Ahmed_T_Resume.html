@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arbaaz Ahmed T — AI Engineer Resume</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+  @page { size: A4; margin: 0; }
+
+  body {
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+    font-size: 10.5px;
+    line-height: 1.5;
+    color: #1a1a2e;
+    background: #f0f0f5;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .resume {
+    width: 210mm;
+    min-height: 297mm;
+    margin: 20px auto;
+    background: #fff;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.12);
+    overflow: hidden;
+  }
+
+  @media print {
+    body { background: #fff; }
+    .resume { margin: 0; box-shadow: none; width: 100%; }
+    .header { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .impact-strip { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .skill-tag { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .career-step { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  }
+
+  /* ══════════ HEADER ══════════ */
+  .header {
+    background: linear-gradient(135deg, #0a1628 0%, #1a2f4a 40%, #1e3a5f 100%);
+    color: #fff;
+    padding: 28px 40px 22px;
+    position: relative;
+  }
+
+  .header::after {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, #00b4d8, #0077b6, #00b4d8);
+  }
+
+  .header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+
+  .header h1 {
+    font-size: 26px;
+    font-weight: 800;
+    letter-spacing: -0.3px;
+    margin-bottom: 3px;
+  }
+
+  .header .title {
+    font-size: 12.5px;
+    font-weight: 500;
+    color: #7ec8e3;
+    margin-bottom: 12px;
+    letter-spacing: 0.2px;
+  }
+
+  .open-badge {
+    background: rgba(0,180,216,0.15);
+    border: 1px solid rgba(0,180,216,0.4);
+    color: #7ec8e3;
+    font-size: 8.5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 4px 10px;
+    border-radius: 3px;
+    white-space: nowrap;
+    margin-top: 4px;
+  }
+
+  .contact-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    font-size: 9.5px;
+    color: #b0c4de;
+  }
+
+  .contact-row a, .contact-row span {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    text-decoration: none;
+    color: #b0c4de;
+    transition: color 0.2s;
+  }
+
+  .contact-row a:hover { color: #fff; }
+
+  .contact-row .icon {
+    width: 13px; height: 13px;
+    flex-shrink: 0;
+    fill: #4da8da;
+  }
+
+  .contact-row a:hover .icon { fill: #7ec8e3; }
+
+  /* ══════════ IMPACT STRIP ══════════ */
+  .impact-strip {
+    background: linear-gradient(90deg, #f0f9ff 0%, #e0f2fe 50%, #f0f9ff 100%);
+    border-bottom: 1px solid #bae6fd;
+    padding: 10px 40px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .impact-item {
+    text-align: center;
+    flex: 1;
+  }
+
+  .impact-num {
+    font-size: 16px;
+    font-weight: 800;
+    color: #0077b6;
+    line-height: 1.2;
+  }
+
+  .impact-label {
+    font-size: 7.5px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    color: #64748b;
+    line-height: 1.3;
+  }
+
+  .impact-sep {
+    width: 1px;
+    height: 28px;
+    background: #cbd5e1;
+  }
+
+  /* ══════════ BODY ══════════ */
+  .body-wrap { display: flex; }
+
+  .main {
+    flex: 1;
+    padding: 18px 28px 24px 40px;
+  }
+
+  .sidebar {
+    width: 200px;
+    background: #f8fafc;
+    padding: 18px 20px 24px 18px;
+    border-left: 1px solid #e2e8f0;
+  }
+
+  /* ══════════ SECTIONS ══════════ */
+  .section { margin-bottom: 15px; }
+
+  .section-title {
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.8px;
+    color: #0a1628;
+    border-bottom: 2px solid #0077b6;
+    padding-bottom: 3px;
+    margin-bottom: 10px;
+    display: inline-block;
+  }
+
+  .sidebar .section-title {
+    font-size: 10px;
+    letter-spacing: 1.2px;
+    display: block;
+    border-bottom-color: #0077b6;
+  }
+
+  /* ══════════ SUMMARY ══════════ */
+  .summary-text {
+    font-size: 10.2px;
+    line-height: 1.65;
+    color: #334155;
+    border-left: 3px solid #0077b6;
+    padding-left: 12px;
+    margin-bottom: 0;
+  }
+
+  .summary-text strong { color: #0a1628; }
+
+  /* ══════════ CAREER TIMELINE ══════════ */
+  .career-timeline {
+    display: flex;
+    align-items: center;
+    gap: 0;
+    margin-bottom: 0;
+    padding: 6px 0;
+  }
+
+  .career-step {
+    flex: 1;
+    text-align: center;
+    padding: 5px 4px;
+    background: #f0f9ff;
+    border: 1px solid #bae6fd;
+    position: relative;
+    font-size: 8px;
+    font-weight: 700;
+    color: #0369a1;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    line-height: 1.3;
+  }
+
+  .career-step:first-child { border-radius: 4px 0 0 4px; }
+  .career-step:last-child { border-radius: 0 4px 4px 0; }
+
+  .career-step.current {
+    background: #0077b6;
+    color: #fff;
+    border-color: #0077b6;
+    font-weight: 800;
+  }
+
+  .career-arrow {
+    width: 0; height: 0;
+    border-top: 8px solid transparent;
+    border-bottom: 8px solid transparent;
+    border-left: 6px solid #bae6fd;
+    flex-shrink: 0;
+  }
+
+  .career-year {
+    display: block;
+    font-size: 7px;
+    font-weight: 500;
+    opacity: 0.7;
+    margin-top: 1px;
+    letter-spacing: 0;
+    text-transform: none;
+  }
+
+  /* ══════════ EXPERIENCE ══════════ */
+  .exp-block { margin-bottom: 13px; }
+
+  .exp-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 1px;
+  }
+
+  .exp-role {
+    font-size: 11.5px;
+    font-weight: 700;
+    color: #0a1628;
+  }
+
+  .exp-dates {
+    font-size: 9px;
+    color: #64748b;
+    white-space: nowrap;
+    font-weight: 600;
+  }
+
+  .exp-company {
+    font-size: 10px;
+    font-weight: 600;
+    color: #0369a1;
+    margin-bottom: 4px;
+  }
+
+  .exp-company .loc {
+    font-weight: 400;
+    color: #94a3b8;
+  }
+
+  .exp-company .duration {
+    font-weight: 400;
+    color: #94a3b8;
+    font-size: 9px;
+  }
+
+  ul.achievements {
+    list-style: none;
+    padding-left: 0;
+  }
+
+  ul.achievements li {
+    position: relative;
+    padding-left: 12px;
+    margin-bottom: 3px;
+    font-size: 9.8px;
+    line-height: 1.5;
+    color: #334155;
+  }
+
+  ul.achievements li::before {
+    content: '▸';
+    position: absolute;
+    left: 0;
+    color: #0077b6;
+    font-weight: 700;
+    font-size: 10px;
+  }
+
+  .metric {
+    font-weight: 700;
+    color: #0077b6;
+  }
+
+  /* ══════════ COMPANY DIVIDER ══════════ */
+  .company-group { margin-bottom: 14px; }
+
+  .company-banner {
+    font-size: 9px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #0369a1;
+    background: #f0f9ff;
+    border-left: 3px solid #0077b6;
+    padding: 4px 10px;
+    margin-bottom: 8px;
+  }
+
+  .company-banner .total-tenure {
+    font-weight: 500;
+    color: #64748b;
+    letter-spacing: 0;
+    text-transform: none;
+    float: right;
+  }
+
+  /* ══════════ SIDEBAR ══════════ */
+  .skill-group { margin-bottom: 10px; }
+
+  .skill-group-title {
+    font-size: 9px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    color: #0a1628;
+    margin-bottom: 4px;
+  }
+
+  .skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 3px;
+  }
+
+  .skill-tag {
+    background: #e0f2fe;
+    color: #0369a1;
+    font-size: 8.5px;
+    font-weight: 600;
+    padding: 2px 7px;
+    border-radius: 2px;
+    white-space: nowrap;
+  }
+
+  .skill-tag.highlight {
+    background: #0077b6;
+    color: #fff;
+  }
+
+  .sidebar .edu-item { margin-bottom: 8px; }
+
+  .sidebar .edu-degree {
+    font-size: 9.5px;
+    font-weight: 700;
+    color: #0a1628;
+    line-height: 1.3;
+  }
+
+  .sidebar .edu-school {
+    font-size: 9px;
+    color: #64748b;
+  }
+
+  .sidebar .edu-year {
+    font-size: 8.5px;
+    color: #94a3b8;
+  }
+
+  .cert-item {
+    font-size: 9px;
+    color: #334155;
+    margin-bottom: 3px;
+    padding-left: 11px;
+    position: relative;
+  }
+
+  .cert-item::before {
+    content: '◆';
+    position: absolute;
+    left: 0;
+    color: #0077b6;
+    font-size: 6px;
+    top: 1px;
+  }
+
+  .award-item {
+    font-size: 9px;
+    color: #334155;
+    margin-bottom: 3px;
+    padding-left: 11px;
+    position: relative;
+    line-height: 1.35;
+  }
+
+  .award-item::before {
+    content: '★';
+    position: absolute;
+    left: 0;
+    color: #f59e0b;
+    font-size: 8px;
+    top: 0;
+  }
+
+  .award-item strong { color: #0a1628; }
+
+  .divider {
+    border: none;
+    border-top: 1px solid #e2e8f0;
+    margin: 7px 0 10px;
+  }
+
+  /* ══════════ DOMAIN TAGS ══════════ */
+  .domain-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 3px;
+  }
+
+  .domain-tag {
+    font-size: 8px;
+    font-weight: 600;
+    color: #065f46;
+    background: #d1fae5;
+    padding: 2px 6px;
+    border-radius: 2px;
+    white-space: nowrap;
+  }
+
+  /* ══════════ SIGNATURE PROJECTS ══════════ */
+  .project-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+    margin-bottom: 0;
+  }
+
+  .project-card {
+    border: 1px solid #e2e8f0;
+    border-radius: 4px;
+    padding: 7px 9px;
+    background: #fafbfc;
+  }
+
+  .project-card-title {
+    font-size: 9.5px;
+    font-weight: 700;
+    color: #0a1628;
+    margin-bottom: 2px;
+    line-height: 1.3;
+  }
+
+  .project-card-desc {
+    font-size: 8.5px;
+    color: #64748b;
+    line-height: 1.4;
+  }
+
+  .project-card-metric {
+    font-size: 8.5px;
+    font-weight: 700;
+    color: #0077b6;
+    margin-top: 2px;
+  }
+</style>
+</head>
+<body>
+
+<div class="resume">
+
+  <!-- ═══════════ HEADER ═══════════ -->
+  <div class="header">
+    <div class="header-top">
+      <div>
+        <h1>ARBAAZ AHMED T</h1>
+        <div class="title">Artificial Intelligence Engineer — Optum Global Solutions (UHG)</div>
+      </div>
+      <div class="open-badge">Open to Opportunities</div>
+    </div>
+    <div class="contact-row">
+      <a href="tel:+918553862919">
+        <svg class="icon" viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24 11.36 11.36 0 0 0 3.58.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.36 11.36 0 0 0 .57 3.58 1 1 0 0 1-.24 1.01l-2.2 2.2z"/></svg>
+        +91 855-386-2919
+      </a>
+      <a href="mailto:arbaazahmed592@gmail.com">
+        <svg class="icon" viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+        arbaazahmed592@gmail.com
+      </a>
+      <a href="https://www.linkedin.com/in/arbaaz-ahmed-t-846722186" target="_blank" rel="noopener">
+        <svg class="icon" viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+        LinkedIn
+      </a>
+      <span>
+        <svg class="icon" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>
+        Bengaluru, India
+      </span>
+    </div>
+  </div>
+
+  <!-- ═══════════ IMPACT STRIP ═══════════ -->
+  <div class="impact-strip">
+    <div class="impact-item">
+      <div class="impact-num">$327K+</div>
+      <div class="impact-label">Annual Cost<br>Savings</div>
+    </div>
+    <div class="impact-sep"></div>
+    <div class="impact-item">
+      <div class="impact-num">1M</div>
+      <div class="impact-label">Records in<br>10 Minutes</div>
+    </div>
+    <div class="impact-sep"></div>
+    <div class="impact-item">
+      <div class="impact-num">5+</div>
+      <div class="impact-label">Awards<br>Received</div>
+    </div>
+    <div class="impact-sep"></div>
+    <div class="impact-item">
+      <div class="impact-num">5+</div>
+      <div class="impact-label">Years<br>Experience</div>
+    </div>
+    <div class="impact-sep"></div>
+    <div class="impact-item">
+      <div class="impact-num">90%+</div>
+      <div class="impact-label">Test<br>Coverage</div>
+    </div>
+  </div>
+
+  <div class="body-wrap">
+
+    <!-- ═══════════ MAIN COLUMN ═══════════ -->
+    <div class="main">
+
+      <!-- SUMMARY -->
+      <div class="section">
+        <div class="section-title">Professional Summary</div>
+        <p class="summary-text">
+          Results-driven <strong>AI Engineer</strong> with <strong>5+ years</strong> building production-grade intelligent systems in <strong>healthcare at enterprise scale</strong>.
+          Architect of AI agents, NLP pipelines, and cloud-native data platforms processing <strong>millions of clinical records</strong> at Optum (UnitedHealth Group).
+          Track record of delivering <strong class="metric">$327K+</strong> in cost savings, <strong class="metric">1M-record</strong> migrations in minutes,
+          and an autonomous DevOps agent earning a <strong>Diamond Innovation Award</strong>.
+          Rapid career progression from Software Engineer to AI Engineer in 5 years, with 3 promotions.
+        </p>
+      </div>
+
+      <!-- CAREER PROGRESSION -->
+      <div class="section" style="margin-bottom:12px;">
+        <div class="section-title">Career Progression</div>
+        <div class="career-timeline">
+          <div class="career-step">Software<br>Engineer<span class="career-year">2021</span></div>
+          <div class="career-arrow"></div>
+          <div class="career-step">Senior<br>Engineer<span class="career-year">2022</span></div>
+          <div class="career-arrow"></div>
+          <div class="career-step">Lead<br>Engineer<span class="career-year">2026</span></div>
+          <div class="career-arrow"></div>
+          <div class="career-step current">AI<br>Engineer<span class="career-year">Now</span></div>
+        </div>
+      </div>
+
+      <!-- SIGNATURE PROJECTS -->
+      <div class="section" style="margin-bottom:12px;">
+        <div class="section-title">Signature Projects</div>
+        <div class="project-grid">
+          <div class="project-card">
+            <div class="project-card-title">Notification AI Framework</div>
+            <div class="project-card-desc">NLP-to-Airflow DAG platform for zero-code Snowflake monitoring with auto email alerting</div>
+            <div class="project-card-metric">Full-stack AI platform · Production</div>
+          </div>
+          <div class="project-card">
+            <div class="project-card-title">Zero DevOps Agent</div>
+            <div class="project-card-desc">Autonomous AI for K8s failure analysis, root-cause identification &amp; automated remediation</div>
+            <div class="project-card-metric">Diamond Innovation Award</div>
+          </div>
+          <div class="project-card">
+            <div class="project-card-title">Carlie AI Chatbot 2.0</div>
+            <div class="project-card-desc">LangChain + Azure OpenAI chatbot with NLP-driven Mongo/Snowflake agents</div>
+            <div class="project-card-metric">Adopted org-wide as standard</div>
+          </div>
+          <div class="project-card">
+            <div class="project-card-title">1M Record Migration</div>
+            <div class="project-card-desc">High-throughput Databricks pipeline for 3-year clinical data migration</div>
+            <div class="project-card-metric">1M records in 10 min</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- EXPERIENCE -->
+      <div class="section">
+        <div class="section-title">Professional Experience</div>
+
+        <!-- ── OPTUM ── -->
+        <div class="company-group">
+          <div class="company-banner">Optum — UnitedHealth Group <span class="total-tenure">3 yrs 5 mos · Bengaluru</span></div>
+
+          <!-- AI Engineer -->
+          <div class="exp-block">
+            <div class="exp-header">
+              <span class="exp-role">Artificial Intelligence Engineer</span>
+              <span class="exp-dates">May 2026 – Present</span>
+            </div>
+            <ul class="achievements">
+              <li>Architected and shipped the <strong>Notification AI Framework</strong> — a full-stack platform (Flask + PostgreSQL + Airflow + Azure OpenAI) that auto-generates Airflow DAGs from natural language, enabling zero-code scheduled Snowflake monitors with email alerting</li>
+              <li>Designed end-to-end ML workflow orchestration combining applied machine learning, Apache Airflow pipelines, and production-grade engineering to automate healthcare data monitoring at scale</li>
+              <li>Delivered measurable impact through reliable AI automation workflows serving production workloads across multiple clinical data teams</li>
+            </ul>
+          </div>
+
+          <!-- Lead SWE -->
+          <div class="exp-block">
+            <div class="exp-header">
+              <span class="exp-role">Lead Software Engineer</span>
+              <span class="exp-dates">Mar 2026 – May 2026</span>
+            </div>
+            <ul class="achievements">
+              <li>Built <strong>Zero DevOps Agent</strong> — an autonomous AI system that analyzes Kubernetes workload failures, identifies root cause, generates action items, and triggers automated alerts; received <strong class="metric">Diamond Innovation Award</strong></li>
+              <li>Engineered high-throughput Databricks pipeline processing <strong class="metric">1M records in 10 minutes</strong> for 3-year clinical data migration (Snowflake → MongoDB), resolving nested JSON and connection pooling bottlenecks</li>
+              <li>Delivered <strong>ECDH Carlie AI Chatbot 2.0</strong> end-to-end using LangChain + Azure OpenAI with NLP-driven Mongo/Snowflake agents; reusable AI UI framework now <strong class="metric">adopted org-wide</strong></li>
+              <li>Shipped <strong>Smart Summary API</strong> with AI guardrails preventing hallucination for FHIR-to-patient-summary — full implementation with testing in <strong class="metric">2 days</strong></li>
+              <li>Led cross-team production deployments (CCD, RSP, ORU, writeback) with vendor coordination; decommissioned legacy Cosmos DB/ECDH 1.0</li>
+            </ul>
+          </div>
+
+          <!-- Senior SWE -->
+          <div class="exp-block">
+            <div class="exp-header">
+              <span class="exp-role">Senior Software Engineer</span>
+              <span class="exp-dates">Jan 2023 – Feb 2026</span>
+            </div>
+            <ul class="achievements">
+              <li>Designed scalable microservices using <strong>Java 11/17/21</strong> and Spring Boot, integrating Snowflake via JDBC for the ECDH healthcare data platform</li>
+              <li>Built ingestion pipelines using <strong>Scala, Databricks, and Azure Blob Storage</strong> for large-scale clinical data processing</li>
+              <li>Developed <strong>Kafka Streams</strong> event-driven applications for real-time message processing across the data platform</li>
+              <li>Created <strong>"Fail-Fast" library</strong> — a reusable framework enforcing early failure detection, improving reliability across all microservices</li>
+              <li>Built <strong>Resource Splitter</strong> for parsing FHIR bundles — achieved only <strong class="metric">8 retryable errors over 4 months</strong> post-launch</li>
+              <li>Implemented deduplication algorithm using circular reference checksums, <strong class="metric">reducing latency and storage costs</strong> in Snowflake &amp; MongoDB</li>
+              <li>Deployed Kafka source connectors for MongoDB reconciliation; led team through zero-prior-experience implementation</li>
+              <li>Achieved <strong class="metric">90%+ unit test coverage</strong> per SonarQube GATE9 standards; mentored team via KT sessions</li>
+            </ul>
+          </div>
+
+        </div>
+
+        <!-- ── HAPPIEST MINDS ── -->
+        <div class="company-group">
+          <div class="company-banner">Happiest Minds Technologies <span class="total-tenure">1 yr 10 mos · Bengaluru</span></div>
+
+          <!-- Senior SWE -->
+          <div class="exp-block">
+            <div class="exp-header">
+              <span class="exp-role">Senior Software Engineer</span>
+              <span class="exp-dates">Jul 2022 – Jan 2023</span>
+            </div>
+            <ul class="achievements">
+              <li>Implemented multi-zone support for wireless <strong>5G network application</strong> using Kubernetes ingress routing for scalable traffic distribution</li>
+              <li>Automated deployment pipelines via shell scripts; set up Nexus repository and <strong>Kubernetes controller (v1.22)</strong></li>
+              <li>Added <strong>Spring Security</strong> authentication layer and Eureka service discovery for microservice orchestration</li>
+              <li>Authored HLD and LLD design documentation for cross-team architectural alignment</li>
+            </ul>
+          </div>
+
+          <!-- SWE -->
+          <div class="exp-block">
+            <div class="exp-header">
+              <span class="exp-role">Software Engineer</span>
+              <span class="exp-dates">Apr 2021 – Jun 2022</span>
+            </div>
+            <ul class="achievements">
+              <li>Designed and developed RESTful APIs using <strong>Spring Boot + PostgreSQL</strong> following microservices architecture patterns</li>
+              <li>Implemented end-to-end service layers: entity modeling, repository patterns, validation, exception handling, and business logic</li>
+              <li>Deployed services to <strong>Kubernetes clusters</strong> with GitLab CI/CD pipelines in production environments</li>
+            </ul>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ═══════════ SIDEBAR ═══════════ -->
+    <div class="sidebar">
+
+      <!-- SKILLS -->
+      <div class="section">
+        <div class="section-title">Technical Skills</div>
+
+        <div class="skill-group">
+          <div class="skill-group-title">AI / ML</div>
+          <div class="skill-tags">
+            <span class="skill-tag highlight">LangChain</span>
+            <span class="skill-tag highlight">Azure OpenAI</span>
+            <span class="skill-tag">NLP</span>
+            <span class="skill-tag">AI Agents</span>
+            <span class="skill-tag">Prompt Eng.</span>
+            <span class="skill-tag">RAG</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <div class="skill-group-title">Languages</div>
+          <div class="skill-tags">
+            <span class="skill-tag highlight">Python</span>
+            <span class="skill-tag highlight">Java</span>
+            <span class="skill-tag">Scala</span>
+            <span class="skill-tag">SQL</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <div class="skill-group-title">Data &amp; Streaming</div>
+          <div class="skill-tags">
+            <span class="skill-tag">Snowflake</span>
+            <span class="skill-tag">MongoDB</span>
+            <span class="skill-tag">Kafka</span>
+            <span class="skill-tag">Spark</span>
+            <span class="skill-tag">Databricks</span>
+            <span class="skill-tag">PostgreSQL</span>
+            <span class="skill-tag">Cosmos DB</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <div class="skill-group-title">Cloud &amp; DevOps</div>
+          <div class="skill-tags">
+            <span class="skill-tag">Azure</span>
+            <span class="skill-tag">Docker</span>
+            <span class="skill-tag">Kubernetes</span>
+            <span class="skill-tag">Airflow</span>
+            <span class="skill-tag">CI/CD</span>
+            <span class="skill-tag">Git</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <div class="skill-group-title">Frameworks</div>
+          <div class="skill-tags">
+            <span class="skill-tag">Spring Boot</span>
+            <span class="skill-tag">Flask</span>
+            <span class="skill-tag">Microservices</span>
+            <span class="skill-tag">FHIR</span>
+            <span class="skill-tag">REST APIs</span>
+          </div>
+        </div>
+      </div>
+
+      <hr class="divider">
+
+      <!-- DOMAIN EXPERTISE -->
+      <div class="section">
+        <div class="section-title">Domain Expertise</div>
+        <div class="domain-list">
+          <span class="domain-tag">Healthcare IT</span>
+          <span class="domain-tag">Clinical Data</span>
+          <span class="domain-tag">HEDIS</span>
+          <span class="domain-tag">FHIR / HL7</span>
+          <span class="domain-tag">Data Pipelines</span>
+          <span class="domain-tag">AI Automation</span>
+          <span class="domain-tag">DevOps / SRE</span>
+          <span class="domain-tag">5G / Telecom</span>
+        </div>
+      </div>
+
+      <hr class="divider">
+
+      <!-- AWARDS -->
+      <div class="section">
+        <div class="section-title">Awards</div>
+        <div class="award-item"><strong>Diamond Innovation Award</strong> — Zero DevOps Agent</div>
+        <div class="award-item"><strong>Diamond Collaboration Award</strong></div>
+        <div class="award-item"><strong>Rising Star Award</strong></div>
+        <div class="award-item"><strong>HEDIS Pro Performance Star</strong></div>
+        <div class="award-item"><strong>PES Super Star</strong> — Exceptional Contribution</div>
+      </div>
+
+      <hr class="divider">
+
+      <!-- CERTIFICATIONS -->
+      <div class="section">
+        <div class="section-title">Certifications</div>
+        <div class="cert-item">Generative AI</div>
+        <div class="cert-item">Azure Data Explorer In-A-Day</div>
+        <div class="cert-item">Java Unit Testing — Spring Boot &amp; Mockito</div>
+        <div class="cert-item">Java 21</div>
+      </div>
+
+      <hr class="divider">
+
+      <!-- EDUCATION -->
+      <div class="section">
+        <div class="section-title">Education</div>
+
+        <div class="edu-item">
+          <div class="edu-degree">Bachelor Of Computer Application (BCA)</div>
+          <div class="edu-school">Bangalore University</div>
+          <div class="edu-year">2017 – 2020</div>
+        </div>
+
+        <div class="edu-item">
+          <div class="edu-degree">Intermediate (12th)</div>
+          <div class="edu-school">Karnataka PU College</div>
+          <div class="edu-year">2015 – 2017</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>
